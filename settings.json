@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "bestlapata.fun",
-    "port": 25565,
+    "port": 14256,
     "version": "",
     "try-creative": false
   },
@@ -29,11 +29,10 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 20,
       "messages": [
         "/ehome",
-        "/login Spawner123",
-        "/ehome"
+        "/login Spawner123"
       ]
     },
     "chat-log": true,
