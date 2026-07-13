@@ -7,12 +7,12 @@
   },
   "server": {
     "ip": "bestlapata.fun",
-    "port": 25565,
+    "port": 2556,
     "version": "",
     "try-creative": false
   },
   "position": {
-    "enabled": true,
+    "enabled": false,
     "x": 0,
     "y": 100,
     "z": 0
